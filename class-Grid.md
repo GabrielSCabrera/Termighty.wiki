@@ -6,7 +6,7 @@ A 2-D rectangular grid containing instances of class `Pixel`.
 
 Creating a 5x5 empty grid
 
-    >>> from Termighty import Grid
+    >>> from Termighty import Grid, Pixel
     >>> grid = Grid.empty((5,5))
 
 Placing an instance of `Pixel` in row three, column 2

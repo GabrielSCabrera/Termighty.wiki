@@ -1,6 +1,10 @@
-# class `Color`
+## Summary
 
-For storing, accessing, and modifying color data.  Is instantiated with a tuple `RGB` containing three integer values in range [0, 255] for color channels *red*, *green*, and *blue*.  Here is an example of the color *black* being created.
+For storing, accessing, and modifying color data.  Is instantiated with a tuple `RGB` containing three integer values in range [0, 255] for color channels *red*, *green*, and *blue*.  
+
+## Examples
+
+Here is an example of the color *black* being created.
 
     >>> from Termighty import Color
     >>> R = 0; G = 0; B = 0

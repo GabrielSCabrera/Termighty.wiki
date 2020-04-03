@@ -9,7 +9,9 @@ Termighty is a python 3.6+ package for high-level terminal interactivity. If you
 ## Getting Started
 
 ### Requirements
-Depends on package `numpy`, which can be installed with the command `pip3 install numpy`.  Includes some developer tools that depend on package `tkinter`, which can be installed with the command `sudo apt-get install python3-tk`.
+Depends on package `numpy`, which can be installed with the command `pip3 install numpy`.  
+
+Includes some developer tools that depend on package `tkinter`, which can be installed with the command `sudo apt-get install python3-tk`.
 
 ### Setup and Testing
 In the terminal
@@ -17,6 +19,4 @@ In the terminal
 2. Open the Termighty directory with the command `cd Termighty`.
 3. Enter the command `make` to install Termighty in pip3 development mode.
 4. (OPTIONAL) Run `make test` to run all unit tests & confirm that there are zero errors.
-5. (OPTIONAL) Run `make logo` to view the Termighty logo, which confirms functionality.
-
-***
+5. (OPTIONAL) Run `make logo` to view the Termighty logo, which confirms terminal compatibility.
